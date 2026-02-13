@@ -1,0 +1,27 @@
+I’m looking for a highly experienced Bubble developer (not junior) to audit and restructure complex privacy rules and workflow logic in a live custom CRM.
+This is not a simple UI task. The issue is at the data layer.
+The app includes:
+• Companies
+• Contacts
+• Projects
+• Interactions
+• Automated follow-up engine
+• Role-based hierarchical dashboards
+We have 3 roles (Representative, Delegate, Manager) with structured visibility and editing rights. Currently, some users can view records but cannot update them due to privacy/workflow conflicts.
+Scope:
+• Full privacy rule audit (read/write, rule order, field-level permissions)
+• Debug “Thing to change” inconsistencies
+• Fix hierarchical edit permissions
+• Validate follow-up automation logic
+• Ensure dashboard data is correctly filtered by hierarchy
+You must have:
+• Proven experience debugging complex Bubble privacy rules
+• Experience with multi-role CRM systems
+• Strong understanding of Bubble data architecture
+Please include examples of similar projects where you fixed privacy or data-layer logic.
+This is precision work. I value clean architecture over quick patches.
+
+telegram : @tony_0415
+discord : @tony_0415
+whatsapp : +1 (830) 822-4604
+for real time communication , I want you to contact me with a app among these apps.
